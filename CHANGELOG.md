@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.0](https://github.com/noir-lang/bigint/compare/v0.1.0-rc.1...v0.1.0) (2026-11-30)
+
+
+### Miscellaneous Chores
+
+* Bump version in README on release and remove stale release-as pin ([#42](https://github.com/noir-lang/bigint/issues/42)) ([a8e6c20](https://github.com/noir-lang/bigint/commit/a8e6c2029105f52151dbade02bb30f511da55c57))
+
 ## 0.1.0-rc.1 (2026-11-12)
 
 

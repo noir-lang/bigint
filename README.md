@@ -28,7 +28,7 @@ In your `Nargo.toml` file, add the version of this library you would like to ins
 
 ```toml
 [dependencies]
-bigint = { tag = "v0.1.0-rc.1", git = "https://github.com/noir-lang/bigint" }
+bigint = { tag = "v0.1.0", git = "https://github.com/noir-lang/bigint" }
 ```
 
 <!-- x-release-please-end -->
